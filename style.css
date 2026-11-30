@@ -4,3 +4,96 @@
 #nav{padding-top:10px}#nav a{min-height:49px}#nav .nav-settings{margin-top:24px;border-top:1px solid #52677d}.sidefoot{margin-top:22px}#tabs{padding:0 20px;gap:0;overflow:auto;scrollbar-width:thin}#tabs .workspace-crumb{padding:16px 6px 16px 0;border:0;font-size:11px;color:#6e879b}#tabs .workspace-crumb:hover{color:#008cff}#tabs .module-divider{color:#a8bdce;margin:0 10px;font-size:11px}#tabs .module-crumb{font-size:11px;font-weight:600;white-space:nowrap;color:#315475;padding-right:17px}.module-tabs{display:flex;align-items:stretch;flex:1;white-space:nowrap}#tabs .module-tabs a{padding:16px 13px;border:0;font-size:12px}.feature-finder-button{margin-left:auto;white-space:nowrap;display:flex;align-items:center;gap:7px;padding:7px 10px;border-color:#d4e2ed;font-size:11px;flex-shrink:0}.feature-finder-button kbd,kbd{font:9px 'Segoe UI',Arial,sans-serif;color:#7891a6;background:#edf3f7;border:1px solid #d7e2eb;border-radius:3px;padding:2px 4px}#sectionnav{display:flex;gap:4px;flex-wrap:wrap;padding:12px 30px 0;border-bottom:1px solid #e2ebf2;background:#f3f8fb}#sectionnav[hidden]{display:none}#sectionnav a{padding:10px 13px;font-size:12px;color:#637e95;border-bottom:2px solid transparent}#sectionnav a.active{color:#007bd1;border-bottom-color:#008cff;background:#eaf5fe}header b{cursor:pointer}.workspace-banner{background:linear-gradient(110deg,#082b4e,#1d567f);padding:30px 34px;margin-bottom:24px;border-radius:5px;color:white}.workspace-banner h2{font-size:27px;font-weight:500;margin:12px 0}.workspace-banner p{color:#c3d9e9;max-width:800px}.workspace-cta{display:inline-block;color:white;font-size:12px;background:#008cff;padding:10px 16px;border-radius:3px;margin-top:5px}.module-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.module-card{display:block;padding:24px;border:1px solid #dce7ef;border-radius:4px;background:white;color:#315475;transition:border-color .15s,box-shadow .15s}.module-card:hover{border-color:#69b9f0;box-shadow:0 4px 18px #173f6012}.module-card h2{margin:13px 0 8px;font-size:17px}.module-card p{font-size:12px;min-height:42px;line-height:1.7}.module-icon{display:inline-grid;place-items:center;width:35px;height:35px;background:#edf7ff;color:#008cff;font-size:21px;border-radius:5px}.module-open{font-size:11px;color:#0083dd}.admin-card{background:#f9fcfe}.workspace-summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:24px 0}.finder-label{display:block;font-size:12px;margin-bottom:8px}#feature-search{width:100%;padding:13px}.finder-count{font-size:11px;margin:12px 0}.finder-results{max-height:52vh;overflow:auto}.finder-results a{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:13px 14px;border-bottom:1px solid #e1ebf3;color:#315475}.finder-results a:hover,.finder-results a:focus-visible{background:#edf7ff}.finder-results b{font-size:13px}.finder-results small{display:block;font-size:10px;line-height:1.6;color:#7790a5;margin-top:5px}.compact #tabs .workspace-crumb{display:none}@media(max-width:1150px){#tabs .workspace-crumb,#tabs .module-divider{display:none}#tabs .module-crumb{max-width:155px;overflow:hidden;text-overflow:ellipsis;padding-right:10px}#tabs .module-tabs a{padding:16px 10px}.module-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.feature-finder-button kbd{display:none}}@media(max-width:800px){#tabs{padding:0 10px}#tabs .module-crumb{display:none}.feature-finder-button span{display:none}#tabs .module-tabs a{padding:15px 10px;font-size:11px}#sectionnav{padding:5px 14px 0}.module-grid{grid-template-columns:1fr}.workspace-summary{grid-template-columns:repeat(2,minmax(0,1fr))}.workspace-banner{padding:23px}.workspace-banner h2{font-size:23px}.module-card p{min-height:0}}@media print{#sectionnav{display:none}}
 
 .brand-home{color:white;display:flex;align-items:center;height:50px}.brand-home:focus-visible{outline-offset:-4px}
+
+/* ===== Readability pass: larger type, steadier spacing ===== */
+body{font-size:15px;line-height:1.55}
+p{font-size:15px;line-height:1.7;margin:8px 0 16px}
+h1{font-size:30px;margin:6px 0 10px}
+h2{font-size:18px;margin:0 0 18px}
+h3{font-size:15.5px;margin:22px 0 10px}
+button{padding:10px 16px;border-radius:4px}
+input,select,textarea{padding:11px 12px;border-radius:4px}
+/* Header & sidebar */
+header small{font-size:13px}
+header em{font-size:13px}
+aside>p{font-size:11.5px;padding:22px 20px 8px}
+nav a{font-size:15px;padding:13px 20px}
+.sidefoot{font-size:13.5px}
+.sidefoot small{font-size:12px}
+/* Tabs & section navigation */
+#tabs a,#tabs .module-tabs a{font-size:14px}
+#tabs .workspace-crumb,#tabs .module-divider,#tabs .module-crumb{font-size:13px}
+#tabs small{font-size:13px}
+.feature-finder-button{font-size:13px;padding:8px 12px}
+kbd,.feature-finder-button kbd{font-size:11px}
+#sectionnav a{font-size:14px;padding:11px 15px}
+/* Page content */
+article{padding:34px 40px}
+.eyebrow{font-size:12px}
+.head{margin-bottom:28px}
+.actions{gap:10px}
+.stats,.workspace-summary{gap:16px;margin:24px 0}
+.stat{padding:22px 24px}
+.stat label{font-size:12px;letter-spacing:.4px}
+.stat strong{font-size:32px}
+.stat small{font-size:12.5px}
+.panel{padding:26px}
+.grid{gap:22px;margin:22px 0}
+.row{padding:15px 0}
+.small{font-size:13px}
+.pill{font-size:12px;padding:5px 9px}
+.notice,.help{font-size:14px}
+.toolbar{margin-bottom:22px}
+table{font-size:14px}
+th{font-size:13px;padding:13px 14px}
+td{padding:15px 14px}
+.ref{font-size:12px}
+.field{font-size:14px;gap:8px}
+.field small{font-size:12.5px}
+.formgrid{gap:20px 24px}
+.details label{font-size:13px}
+.details div{font-size:15px}
+.col span{font-size:13px}
+.col small{font-size:12px}
+.point{font-size:12px}
+.event{font-size:14px}
+.event p{font-size:12.5px}
+.connections span{font-size:13px}
+ul.guide{font-size:14px}
+.error{font-size:14px}
+#toast{font-size:14px}
+footer{font-size:12.5px;margin:0 40px;padding:20px 0}
+/* Workspace home & modules */
+.workspace-banner{padding:34px 38px;margin-bottom:28px}
+.workspace-banner h2{font-size:30px}
+.workspace-banner p{font-size:16px}
+.workspace-cta{font-size:14px;padding:11px 18px}
+.module-grid,.catalogue-grid{gap:20px}
+.module-card{padding:26px}
+.module-card h2{font-size:19px}
+.module-card p{font-size:14.5px}
+.module-open{font-size:13.5px}
+.finder-label{font-size:14px}
+.finder-count{font-size:13px}
+.finder-results b{font-size:15px}
+.finder-results small{font-size:12.5px}
+/* Library */
+.library-hero h2{font-size:30px}
+.hero-count span{font-size:14px}
+.catalogue-grid h2{font-size:19px}
+.chip{font-size:12px;padding:5px 10px}
+.formula{font-size:13.5px}
+.tagpicker legend{font-size:14px}
+.tagpicker input[type=search]{font-size:13px}
+.pick-options label{font-size:13px}
+.report-flow{font-size:14px}
+/* Panels placed directly in the page get breathing room before the next block */
+#app>.panel{margin-bottom:28px}
+.toolbar input[type=search],.toolbar input:not([type]){min-width:280px}
+@media(max-width:700px){.toolbar input[type=search],.toolbar input:not([type]){min-width:0;width:100%}}
+/* Slightly wider sidebar so menu labels fit on one line */
+aside{width:250px}main{margin-left:250px}.compact aside{width:58px}.compact main{margin-left:58px}
+/* Smaller screens keep tighter gutters */
+@media(max-width:1150px){#tabs .module-tabs a{padding:16px 11px}}
+@media(max-width:800px){#tabs .module-tabs a{font-size:13px}}
+@media(max-width:700px){aside{width:58px}main{margin-left:58px}.compact aside{display:none}.compact main{margin-left:0}article{padding:22px 16px}footer{margin:0 16px}.panel{padding:18px}.stat{padding:16px}.stat strong{font-size:26px}h1{font-size:25px}.workspace-banner{padding:24px}.workspace-banner h2{font-size:24px}nav a{padding:13px 18px}header em{font-size:11px}}
