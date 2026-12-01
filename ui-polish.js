@@ -75,7 +75,19 @@
     var want=m.toUpperCase();
     if(eb.textContent!==want&&eb.textContent==='SUSTAINABILITY & ESG')eb.textContent=want;
   }
-  function run(root){(root||document).querySelectorAll('button,a.workspace-cta').forEach(decorate);moduleEyebrow()}
+  /* Empty tables: mark the single "No …" row so CSS can show a placeholder illustration. */
+  function emptyCells(){
+    document.querySelectorAll('#app td[colspan]:not(.empty-cell)').forEach(function(td){
+      var tb=td.closest('tbody,table');
+      if(tb&&tb.querySelectorAll('td').length===1&&/^(no |nothing )/i.test(td.textContent.trim()))td.classList.add('empty-cell');
+    });
+    /* Short plain "No … yet / recorded." paragraphs inside panels get the same placeholder. */
+    document.querySelectorAll('#app .panel p:not([class])').forEach(function(p){
+      var t=p.textContent.trim();
+      if(t.length<70&&/^no [^.]*\.$/i.test(t)&&!p.children.length)p.classList.add('empty');
+    });
+  }
+  function run(root){(root||document).querySelectorAll('button,a.workspace-cta').forEach(decorate);moduleEyebrow();emptyCells()}
   var queued=false;
   new MutationObserver(function(){if(queued)return;queued=true;requestAnimationFrame(function(){queued=false;run()})})
     .observe(document.body,{childList:true,subtree:true});
